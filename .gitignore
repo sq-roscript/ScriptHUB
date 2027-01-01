@@ -1,0 +1,14 @@
+# Public repo: ONLY the six original scripts + the public hub + free.txt.
+# All other scripts, masters and version archives stay local (not in GitHub).
+/*
+!/.gitignore
+!/free.txt
+!/dist/
+/dist/*
+!/dist/hub.luau
+!/dist/catboy_assist.luau
+!/dist/chess_assist.luau
+!/dist/destroy_planets_assist.luau
+!/dist/paint_town_assist.luau
+!/dist/parkour_reborn_assist.luau
+!/dist/table_tennis_assist.luau
